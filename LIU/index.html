@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca L.I.U. — instrumentos legais do Plano Diretor, mapas mentais, resumos e tutorial sobre índices urbanísticos.">
+  <title>Biblioteca L.I.U.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="topo">
+    <div class="container topo__inner">
+      <a href="#" class="marca" aria-label="Biblioteca L.I.U. — página inicial">
+        <span class="marca__selo" aria-hidden="true">LIU</span>
+        <span class="marca__texto">
+          <strong>Biblioteca L.I.U.</strong>
+          <small>Legislação · Informação · Urbanismo</small>
+        </span>
+      </a>
+
+
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#instrumentos">Instrumentos legais</a>
+        <a href="#mapas">Mapas mentais</a>
+        <a href="#resumos">Resumos</a>
+        <a href="#tutorial">Tutorial</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="conteudo">
+
+
+    <!-- ===================== APRESENTAÇÃO ===================== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__texto">
+          <p class="sobretitulo">Acervo do Plano Diretor</p>
+          <h1>Entenda as regras que desenham a sua cidade.</h1>
+          <p class="hero__lead">
+            A Biblioteca L.I.U. reúne os instrumentos legais do Plano Diretor
+            em linguagem acessível: leis na íntegra, mapas mentais, resumos
+            e um tutorial sobre os índices urbanísticos.
+          </p>
+
+
+          <form class="busca" role="search" action="#">
+            <label for="campo-busca" class="sr-only">Buscar no acervo</label>
+            <input id="campo-busca" type="search" placeholder="Buscar lei, tema ou índice (ex.: taxa de ocupação)">
+            <button type="submit">Buscar</button>
+          </form>
+
+
+          <ul class="hero__numeros" aria-label="Acervo em números">
+            <li><strong>6</strong><span>instrumentos legais</span></li>
+            <li><strong>6</strong><span>mapas mentais</span></li>
+            <li><strong>6</strong><span>resumos</span></li>
+            <li><strong>1</strong><span>tutorial</span></li>
+          </ul>
+        </div>
+
+
+        <!-- Ilustração: estante de livros -->
+        <div class="estante" aria-hidden="true">
+          <div class="estante__prateleira">
+            <span class="livro livro--1">Plano Diretor</span>
+            <span class="livro livro--2">Uso do Solo</span>
+            <span class="livro livro--3">Parcelamento</span>
+            <span class="livro livro--4 livro--inclinado">Obras</span>
+          </div>
+          <div class="estante__prateleira">
+            <span class="livro livro--5">Zoneamento</span>
+            <span class="livro livro--6">Posturas</span>
+            <span class="livro livro--7">Mapas</span>
+            <span class="livro livro--8">Resumos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== INSTRUMENTOS LEGAIS ===================== -->
+    <section id="instrumentos" class="secao">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">01 · Acervo</p>
+          <h2>Instrumentos legais do Plano Diretor</h2>
+          <p>Leis e códigos que regulamentam o crescimento, o uso e a ocupação do território municipal.</p>
+        </header>
+
+
+        <div class="filtros" role="group" aria-label="Filtrar por categoria">
+          <button class="filtro filtro--ativo" type="button">Todos</button>
+          <button class="filtro" type="button">Leis complementares</button>
+          <button class="filtro" type="button">Códigos</button>
+          <button class="filtro" type="button">Decretos</button>
+        </div>
+
+
+        <div class="grade grade--3">
+          <article class="cartao-lei">
+            <h3>Estatuto da Cidade</h3>
+            <p>Lei Federal nº 10.257/2001: diretrizes gerais da política urbana e instrumentos para garantir a função social da cidade e da propriedade.</p>
+          </article>
+
+
+          <article class="cartao-lei">
+            <h3>Plano Diretor de Desenvolvimento Integrado (PDDI)</h3>
+            <p>Planejamento metropolitano que organiza as funções públicas de interesse comum entre os municípios da região.</p>
+          </article>
+
+
+          <article class="cartao-lei">
+            <h3>Plano Diretor</h3>
+            <p>Instrumento básico da política de desenvolvimento e expansão urbana. Define diretrizes, macrozonas e instrumentos do Estatuto da Cidade.</p>
+          </article>
+
+
+          <article class="cartao-lei">
+            <h3>Lei do Sistema Viário</h3>
+            <p>Define a hierarquia das vias, suas dimensões mínimas e as diretrizes para a circulação e a mobilidade urbana.</p>
+          </article>
+
+
+          <article class="cartao-lei">
+            <h3>Lei de Uso e Ocupação do Solo</h3>
+            <p>Estabelece os índices urbanísticos de cada zona: taxa de ocupação, coeficiente de aproveitamento, recuos e gabarito.</p>
+          </article>
+
+
+          <article class="cartao-lei">
+            <h3>Código de Obras</h3>
+            <p>Normas técnicas de construção, segurança, salubridade e acessibilidade das edificações, além do processo de licenciamento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MAPAS MENTAIS ===================== -->
+    <section id="mapas" class="secao secao--alternada">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">02 · Visualizar</p>
+          <h2>Mapas mentais</h2>
+          <p>A estrutura de cada lei em um só olhar: temas, capítulos e conexões entre os instrumentos.</p>
+        </header>
+
+
+        <div class="mapas">
+          <!-- 1. Estatuto da Cidade (PDF) -->
+          <article class="mapa-item" id="mapa-estatuto">
+            <div class="mapa-item__texto">
+              <span class="mapa-item__num">01</span>
+              <h3>Estatuto da Cidade</h3>
+              <p>Lei Federal nº 10.257/2001: diretrizes gerais da política urbana e instrumentos para garantir a função social da cidade.</p>
+              <a href="Mapa%20Mental%20%C3%A2__%20Estatuto%20da%20Cidade.pdf" target="_blank" rel="noopener" class="botao botao--primario">Abrir PDF</a>
+            </div>
+            <div class="mapa-item__previa mapa-item__previa--pdf">
+              <object data="Mapa%20Mental%20%C3%A2__%20Estatuto%20da%20Cidade.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Mapa mental do Estatuto da Cidade">
+                <a href="Mapa%20Mental%20%C3%A2__%20Estatuto%20da%20Cidade.pdf" target="_blank" rel="noopener" class="mapa-item__pdf">PDF</a>
+              </object>
+            </div>
+          </article>
+
+          <!-- 2. PDDI (PDF) -->
+          <article class="mapa-item" id="mapa-pddi">
+            <div class="mapa-item__texto">
+              <span class="mapa-item__num">02</span>
+              <h3>Plano Diretor de Desenvolvimento Integrado (PDDI)</h3>
+              <p>Planejamento metropolitano: funções públicas de interesse comum entre os municípios da região.</p>
+              <a href="Mapa%20Mental%20%C3%A2__%20PDDI.pdf" target="_blank" rel="noopener" class="botao botao--primario">Abrir PDF</a>
+            </div>
+            <div class="mapa-item__previa mapa-item__previa--pdf">
+              <object data="Mapa%20Mental%20%C3%A2__%20PDDI.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Mapa mental do PDDI">
+                <a href="Mapa%20Mental%20%C3%A2__%20PDDI.pdf" target="_blank" rel="noopener" class="mapa-item__pdf">PDF</a>
+              </object>
+            </div>
+          </article>
+
+          <!-- 3. Plano Diretor (JPG) -->
+          <article class="mapa-item" id="mapa-plano-diretor">
+            <div class="mapa-item__texto">
+              <span class="mapa-item__num">03</span>
+              <h3>Plano Diretor</h3>
+              <p>Instrumento básico da política de desenvolvimento e expansão urbana do município.</p>
+              <a href="Mapa%20mental%20-%20PLANO%20DIRETOR%20.jpg" target="_blank" rel="noopener" class="botao botao--primario">Ver imagem</a>
+            </div>
+            <a href="Mapa%20mental%20-%20PLANO%20DIRETOR%20.jpg" target="_blank" rel="noopener" class="mapa-item__previa">
+              <img src="Mapa%20mental%20-%20PLANO%20DIRETOR%20.jpg" alt="Mapa mental do Plano Diretor" loading="lazy">
+            </a>
+          </article>
+
+          <!-- 4. Lei do Sistema Viário (JPG) -->
+          <article class="mapa-item" id="mapa-sistema-viario">
+            <div class="mapa-item__texto">
+              <span class="mapa-item__num">04</span>
+              <h3>Lei do Sistema Viário</h3>
+              <p>Hierarquia das vias, dimensões mínimas e diretrizes para a circulação e a mobilidade urbana.</p>
+              <a href="MAPA%20MENTAL%20LEI%20DO%20SISTEMA%20VI%C3%81RIO.jpg" target="_blank" rel="noopener" class="botao botao--primario">Ver imagem</a>
+            </div>
+            <a href="MAPA%20MENTAL%20LEI%20DO%20SISTEMA%20VI%C3%81RIO.jpg" target="_blank" rel="noopener" class="mapa-item__previa">
+              <img src="MAPA%20MENTAL%20LEI%20DO%20SISTEMA%20VI%C3%81RIO.jpg" alt="Mapa mental da Lei do Sistema Viário" loading="lazy">
+            </a>
+          </article>
+
+          <!-- 5. Lei de Uso e Ocupação do Solo (JPG) -->
+          <article class="mapa-item" id="mapa-uso-ocupacao">
+            <div class="mapa-item__texto">
+              <span class="mapa-item__num">05</span>
+              <h3>Lei de Uso e Ocupação do Solo</h3>
+              <p>Índices urbanísticos de cada zona: taxa de ocupação, coeficiente de aproveitamento, recuos e gabarito.</p>
+              <a href="MAPA%20MENTAL%20LEI%20DE%20USO%20E%20OCUPA%C3%87%C3%83O%20DO%20SOLO.jpg" target="_blank" rel="noopener" class="botao botao--primario">Ver imagem</a>
+            </div>
+            <a href="MAPA%20MENTAL%20LEI%20DE%20USO%20E%20OCUPA%C3%87%C3%83O%20DO%20SOLO.jpg" target="_blank" rel="noopener" class="mapa-item__previa">
+              <img src="MAPA%20MENTAL%20LEI%20DE%20USO%20E%20OCUPA%C3%87%C3%83O%20DO%20SOLO.jpg" alt="Mapa mental da Lei de Uso e Ocupação do Solo" loading="lazy">
+            </a>
+          </article>
+
+          <!-- 6. Código de Obras (JPG) -->
+          <article class="mapa-item" id="mapa-codigo-obras">
+            <div class="mapa-item__texto">
+              <span class="mapa-item__num">06</span>
+              <h3>Código de Obras</h3>
+              <p>Normas de construção, segurança, salubridade e acessibilidade das edificações.</p>
+              <a href="MAPA%20MENTAL%20C%C3%93DIGO%20DE%20OBRAS%20E%20EDIFICA%C3%87%C3%95ES.jpg" target="_blank" rel="noopener" class="botao botao--primario">Ver imagem</a>
+            </div>
+            <a href="MAPA%20MENTAL%20C%C3%93DIGO%20DE%20OBRAS%20E%20EDIFICA%C3%87%C3%95ES.jpg" target="_blank" rel="noopener" class="mapa-item__previa">
+              <img src="MAPA%20MENTAL%20C%C3%93DIGO%20DE%20OBRAS%20E%20EDIFICA%C3%87%C3%95ES.jpg" alt="Mapa mental do Código de Obras e Edificações" loading="lazy">
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== RESUMOS ===================== -->
+    <section id="resumos" class="secao">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">03 · Compreender</p>
+          <h2>Resumos dos instrumentos legais</h2>
+          <p>O essencial de cada lei em poucos minutos de leitura. Clique para expandir.</p>
+        </header>
+
+
+        <div class="resumos">
+          <details class="resumo" open>
+            <summary>
+              <span class="resumo__titulo">Lei do Plano Diretor</span>
+              <span class="resumo__tempo">5 min de leitura</span>
+            </summary>
+            <div class="resumo__corpo">
+              <p><strong>O que é:</strong> o instrumento básico da política urbana do município, obrigatório para cidades com mais de 20 mil habitantes (Estatuto da Cidade, Lei nº 10.257/2001).</p>
+              <ul>
+                <li>Define a função social da cidade e da propriedade.</li>
+                <li>Organiza o território em macrozonas.</li>
+                <li>Prevê instrumentos como IPTU progressivo, outorga onerosa e ZEIS.</li>
+                <li>Deve ser revisto, no mínimo, a cada 10 anos.</li>
+              </ul>
+            </div>
+          </details>
+
+
+          <details class="resumo">
+            <summary>
+              <span class="resumo__titulo">Lei de Uso e Ocupação do Solo</span>
+              <span class="resumo__tempo">6 min de leitura</span>
+            </summary>
+            <div class="resumo__corpo">
+              <p><strong>O que é:</strong> a lei que diz <em>o que</em> e <em>quanto</em> se pode construir em cada terreno.</p>
+              <ul>
+                <li>Fixa os índices urbanísticos de cada zona.</li>
+                <li>Classifica as atividades por grau de impacto.</li>
+                <li>Exige Estudo de Impacto de Vizinhança (EIV) quando cabível.</li>
+              </ul>
+            </div>
+          </details>
+
+
+          <details class="resumo">
+            <summary>
+              <span class="resumo__titulo">Lei de Parcelamento do Solo</span>
+              <span class="resumo__tempo">4 min de leitura</span>
+            </summary>
+            <div class="resumo__corpo">
+              <p><strong>O que é:</strong> regulamenta a divisão de glebas em lotes, complementando a Lei Federal nº 6.766/1979.</p>
+              <ul>
+                <li>Define área e testada mínimas dos lotes.</li>
+                <li>Exige reserva de áreas verdes e institucionais.</li>
+                <li>Estabelece a infraestrutura mínima obrigatória.</li>
+              </ul>
+            </div>
+          </details>
+
+
+          <details class="resumo">
+            <summary>
+              <span class="resumo__titulo">Código de Obras e Edificações</span>
+              <span class="resumo__tempo">5 min de leitura</span>
+            </summary>
+            <div class="resumo__corpo">
+              <p><strong>O que é:</strong> o conjunto de normas técnicas para projetar, licenciar e executar edificações.</p>
+              <ul>
+                <li>Dimensões mínimas de cômodos, ventilação e iluminação.</li>
+                <li>Regras de acessibilidade e segurança contra incêndio.</li>
+                <li>Procedimentos de alvará e habite-se.</li>
+              </ul>
+            </div>
+          </details>
+
+
+          <details class="resumo">
+            <summary>
+              <span class="resumo__titulo">Lei de Zoneamento</span>
+              <span class="resumo__tempo">4 min de leitura</span>
+            </summary>
+            <div class="resumo__corpo">
+              <p><strong>O que é:</strong> o mapa legal da cidade, que separa usos para evitar conflitos e orientar o crescimento.</p>
+              <ul>
+                <li>Zonas residenciais, comerciais, mistas, industriais e especiais.</li>
+                <li>Usos permitidos, permissíveis e proibidos por zona.</li>
+              </ul>
+            </div>
+          </details>
+
+
+          <details class="resumo">
+            <summary>
+              <span class="resumo__titulo">Código de Posturas</span>
+              <span class="resumo__tempo">3 min de leitura</span>
+            </summary>
+            <div class="resumo__corpo">
+              <p><strong>O que é:</strong> as regras de convivência no espaço público.</p>
+              <ul>
+                <li>Conservação de calçadas e terrenos.</li>
+                <li>Controle de ruído e publicidade.</li>
+                <li>Funcionamento de comércio e eventos.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== TUTORIAL ===================== -->
+    <section id="tutorial" class="secao secao--escura">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">04 · Aprender</p>
+          <h2>Tutorial: por que os índices urbanísticos importam?</h2>
+          <p>Eles são os números que transformam o Plano Diretor em realidade — definem quanto, como e onde se pode construir em cada lote.</p>
+        </header>
+
+
+        <div class="tutorial">
+          <!-- Diagrama do lote -->
+          <figure class="lote">
+            <svg viewBox="0 0 360 300" role="img" aria-labelledby="lote-titulo lote-desc">
+              <title id="lote-titulo">Diagrama de um lote urbano</title>
+              <desc id="lote-desc">Lote visto de cima com a edificação, recuos frontal e laterais e área permeável.</desc>
+              <rect class="lote__terreno" x="40" y="20" width="280" height="240"/>
+              <rect class="lote__permeavel" x="40" y="200" width="280" height="60"/>
+              <rect class="lote__edificacao" x="90" y="70" width="180" height="110"/>
+              <g class="lote__cotas">
+                <line x1="180" y1="20" x2="180" y2="70"/>
+                <text x="186" y="50">recuo frontal</text>
+                <line x1="40" y1="125" x2="90" y2="125"/>
+                <text x="46" y="118">lateral</text>
+                <line x1="270" y1="125" x2="320" y2="125"/>
+                <text x="274" y="118">lateral</text>
+              </g>
+              <text class="lote__rotulo" x="180" y="130">Edificação</text>
+              <text class="lote__rotulo lote__rotulo--claro" x="180" y="236">Área permeável</text>
+              <text class="lote__rua" x="180" y="290">— RUA —</text>
+            </svg>
+            <figcaption>Lote visto de cima: cada elemento é controlado por um índice.</figcaption>
+          </figure>
+
+
+          <!-- Passos -->
+          <ol class="passos">
+            <li class="passo">
+              <h3>Taxa de Ocupação <abbr title="Taxa de Ocupação">(TO)</abbr></h3>
+              <p>Percentual do terreno que pode ser coberto pela projeção da edificação. Garante espaço livre, ventilação e insolação.</p>
+              <p class="formula">TO = área projetada ÷ área do lote</p>
+            </li>
+            <li class="passo">
+              <h3>Coeficiente de Aproveitamento <abbr title="Coeficiente de Aproveitamento">(CA)</abbr></h3>
+              <p>Quantas vezes a área do lote pode ser construída somando todos os pavimentos. Controla a densidade e a demanda por infraestrutura.</p>
+              <p class="formula">CA = área construída total ÷ área do lote</p>
+            </li>
+            <li class="passo">
+              <h3>Taxa de Permeabilidade <abbr title="Taxa de Permeabilidade">(TP)</abbr></h3>
+              <p>Parte do terreno que deve permitir a infiltração da água da chuva. Reduz enchentes e ilhas de calor.</p>
+              <p class="formula">TP = área permeável ÷ área do lote</p>
+            </li>
+            <li class="passo">
+              <h3>Recuos e afastamentos</h3>
+              <p>Distâncias mínimas entre a edificação e os limites do lote. Preservam a privacidade, a paisagem e o alargamento futuro das vias.</p>
+            </li>
+            <li class="passo">
+              <h3>Gabarito</h3>
+              <p>Altura máxima ou número de pavimentos permitido. Protege a paisagem, o patrimônio e o acesso à luz solar.</p>
+            </li>
+          </ol>
+        </div>
+
+
+        <!-- Exemplo prático -->
+        <aside class="exemplo">
+          <h3>Exemplo prático</h3>
+          <p>Lote de <strong>400 m²</strong> em uma zona com <strong>TO = 50%</strong>, <strong>CA = 2,0</strong> e <strong>TP = 20%</strong>:</p>
+          <ul class="exemplo__resultados">
+            <li><span>200 m²</span>projeção máxima da edificação</li>
+            <li><span>800 m²</span>área construída total permitida</li>
+            <li><span>80 m²</span>de solo permeável obrigatório</li>
+            <li><span>4</span>pavimentos de 200 m² cada (se o gabarito permitir)</li>
+          </ul>
+        </aside>
+
+
+        <div class="porque">
+          <article>
+            <h3>Para a cidade</h3>
+            <p>Equilibra densidade e infraestrutura: água, esgoto, transporte e escolas são dimensionados a partir desses números.</p>
+          </article>
+          <article>
+            <h3>Para o meio ambiente</h3>
+            <p>Mantém solo permeável, áreas verdes e circulação de ar, reduzindo alagamentos e calor urbano.</p>
+          </article>
+          <article>
+            <h3>Para o cidadão</h3>
+            <p>Dá segurança jurídica a quem constrói e protege o vizinho de sombra excessiva, ruído e perda de privacidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <div>
+        <strong>Biblioteca L.I.U.</strong>
+        <p>Projeto LIU — acesso cidadão à legislação urbanística.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <a href="#instrumentos">Instrumentos</a>
+        <a href="#mapas">Mapas mentais</a>
+        <a href="#resumos">Resumos</a>
+        <a href="#tutorial">Tutorial</a>
+      </nav>
+      <p class="rodape__aviso">Os resumos têm caráter informativo e não substituem o texto oficial das leis.</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>
